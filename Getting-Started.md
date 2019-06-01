@@ -36,5 +36,5 @@
 </p>
 2. The `View` menu then gives heaps of options for inspecting the device behaviour, but perhaps the most useful is the `Configuration View` which lets you change all of the configuration options in GUI.
 <p align="center">
-<img src="https://github.com/dalymople/DeadReckoner/blob/master/Images/u-center_cfg.jpg" alt="Connecting u-center to the device." width="600"/>
+<img src="https://github.com/dalymople/DeadReckoner/blob/master/Images/u-center_cfg.jpg" alt="Using u-center to configure the device." width="600"/>
 </p>
