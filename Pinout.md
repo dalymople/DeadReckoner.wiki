@@ -29,13 +29,13 @@
 <p align="center">
 <img src="https://github.com/dalymople/DeadReckoner/blob/master/Images/pinout_wirepads.jpg" alt="Wire pads pinout" width="600"/>
 </p>
-<p> All of the wire pad connections are optional and provide an alternative way to break out the signals. <b>NB</b> these signals must be configured by jumpers and some are connected. See the above descriptions for the pin functions.</p>
+<p> All of the wire pad connections are optional and provide an alternative way to break out the signals.<br><b>NB</b> these signals must be configured by jumpers and some are connected. See the above descriptions for the pin functions.</p>
 
 ## Antenna Connector
 <p align="center">
 <img src="https://github.com/dalymople/DeadReckoner/blob/master/Images/pinout_ufl.jpg" alt="Antenna pinout" width="600"/>
 </p>
-<p> The antenna connector is a uFL connector and is biased to support active antennas. An external antenna is required as there is no internal antenna in this module <b>NB</b> this connector is small and delicate! Use strain relief and avoid repeatedly connecting and disconnecting cables.</p>
+<p> The antenna connector is a uFL connector and is biased to support active antennas. An external antenna is required as there is no internal antenna in this module.<br><b>NB</b> this connector is small and delicate! Use strain relief and avoid repeatedly connecting and disconnecting cables.</p>
 
 ## USB Connector
 <p align="center">
