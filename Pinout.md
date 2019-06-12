@@ -42,9 +42,11 @@
 <img src="https://github.com/dalymople/DeadReckoner/blob/master/Images/pinout_usb.jpg" alt="USB pinout" width="600"/>
 </p>
 <p>The USB connector allows the module to be connected to a computer (or other USB host). When this connector is connected it will enumerate as a com port and light the USB led. In order to prevent back feeding into the header pins, the device cannot be powered from the USB port alone.</p>
+<p><b>NB</b> Please be careful with this connector, it will take normal use but it is not bullet proof. When removing a cable, pull the cable straight out of the connecter without twisting it up or down.</p>
 
 ## Battery Connector
 <p align="center">
 <img src="https://github.com/dalymople/DeadReckoner/blob/master/Images/pinout_battery.jpg" alt="USB pinout" width="600"/>
 </p>
-<p>The battery connector allows for the connection of a 12mm diameter backup battery (CR1220 or CR1225). The battery prevents the volatile memory from being wiped on power down which leads too much faster position fixes. If the module has not moved since power down, the dead reckoning behaviour will allow navigation to start immediately even without a GPS position fix.</p>
+<p>The battery connector allows for the connection of a 12mm diameter backup battery (CR1220 or CR1225). The plus symbol on the connector shows the correct battery orientation.<br>
+The battery prevents the volatile memory from being wiped on power down which leads too much faster position fixes. If the module has not moved since power down, the dead reckoning behaviour will allow navigation to start immediately even without a GPS position fix.</p>
