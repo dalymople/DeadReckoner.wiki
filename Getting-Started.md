@@ -4,13 +4,13 @@
 ## Step 1. Power supply pins
 <p>The first step is to connect a +5v power supply to the power pins. Double check the polarity of your connections and leave the power off for now.</p>
 <p align="center">
-<img src="https://github.com/dalymople/DeadReckoner/blob/master/Images/connect_power.jpg" alt="Connecting power supply to the device." width="600"/>
+<img src="https://github.com/dalymople/DeadReckoner/blob/master/Images/RPi Module/connect_power.jpg" alt="Connecting power supply to the device." width="600"/>
 </p>
 
 ## Step 2. Antenna connector
 <p>Now connect the antenna to the uFL connector. Small active patch antenna's will work, but a high quality antenna that handles multiple constellations (GPS, GLONASS, BeiDou and Galileo) with high gain will provide the bast signal.</p>
 <p align="center">
-<img src="https://github.com/dalymople/DeadReckoner/blob/master/Images/connect_ant.jpg" alt="Connecting antenna to the device." width="600"/>
+<img src="https://github.com/dalymople/DeadReckoner/blob/master/Images/RPi Module/connect_ant.jpg" alt="Connecting antenna to the device." width="600"/>
 </p>
 
 ## Step 3. Power up the module
@@ -19,7 +19,7 @@
 ## Step 4. Connect the usb cable
 <p>Now that the power is turned on it is time to connect the USB cable to the USB micro port and to your computer. The GPS module will automatically enumerate as a com port if your computer.</p>
 <p align="center">
-<img src="https://github.com/dalymople/DeadReckoner/blob/master/Images/connect_usb.jpg" alt="Connecting usb to the device." width="600"/>
+<img src="https://github.com/dalymople/DeadReckoner/blob/master/Images/RPi Module/connect_usb.jpg" alt="Connecting usb to the device." width="600"/>
 </p>
 
 ### Serial Monitor
