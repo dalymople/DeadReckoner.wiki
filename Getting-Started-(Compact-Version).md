@@ -4,7 +4,7 @@
 ## Step 1. Antenna connector
 <p>Connect the antenna to the uFL connector. Small active patch antenna's will work, but a high quality antenna that handles multiple constellations (GPS, GLONASS, BeiDou and Galileo) with high gain will provide the bast signal.</p>
 <p align="center">
-<img src="https://github.com/dalymople/DeadReckoner/blob/master/Images/RPi Module/connect_ant.jpg" alt="Connecting antenna to the device." width="600"/>
+<img src="https://github.com/dalymople/DeadReckoner/blob/master/Images/Compact Module/connect_ant.jpg" alt="Connecting antenna to the device." width="600"/>
 </p>
 
 ## Step 2. Connect the usb cable
